@@ -5,7 +5,7 @@ health insurance than others, using U.S. Census data for all 169 towns.
 
 **[Read the full report (PDF)](TownProjectCT.pdf)** | **[See the code](TownProjectCT.Rmd)**
 
-![Map of the percent of residents without health insurance in each Connecticut town](figures/map.png)
+![Map of the percent of residents without health insurance in each Connecticut town](map.png)
 
 ## Key findings
 
@@ -45,7 +45,8 @@ hold the other predictors constant.
    and save it with `tidycensus::census_api_key("YOUR_KEY", install = TRUE)`.
 3. Restart R, open `TownProjectCT.Rmd`, and click **Knit**.
 
-The first run saves the Census data in a `data` folder, and later runs reuse it.
+The report reads the saved Census data in `ct_pred.rds` and `ct_outcome.rds`.
+Delete those two files to download a fresh copy.
 
 ## Author
 
